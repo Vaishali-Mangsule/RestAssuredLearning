@@ -1,0 +1,74 @@
+19:46:08.267 [TestNG-test-Test-3] INFO  api.test.UserTest - Test data setup complete for user: gerardo.roberts
+19:46:08.298 [TestNG-test-Test-3] INFO  api.test.UserTest - Starting UPDATE user test for: gerardo.roberts
+19:46:08.299 [TestNG-test-Test-1] INFO  api.test.UserTest - Starting POST user test for: gerardo.roberts
+19:46:08.300 [TestNG-test-Test-2] INFO  api.test.UserTest - Starting GET user test for: gerardo.roberts
+19:46:08.301 [TestNG-test-Test-4] INFO  api.test.UserTest - Starting DELETE user test for: gerardo.roberts
+19:46:11.694 [TestNG-test-Test-3] INFO  api.test.UserTest - UPDATE user test passed for: gerardo.roberts
+19:46:11.694 [TestNG-test-Test-1] INFO  api.test.UserTest - POST user test passed for: gerardo.roberts
+19:46:13.124 [TestNG-test-Test-3] INFO  api.test.UserTest - Verified updated user details for: gerardo.roberts
+19:46:27.936 [TestNG-test-Test-4] INFO  api.test.UserTest - Test data setup complete for user: herbert.braun
+19:46:27.960 [TestNG-test-Test-1] INFO  api.test.UserTest - Starting POST user test for: herbert.braun
+19:46:27.961 [TestNG-test-Test-4] INFO  api.test.UserTest - Starting DELETE user test for: herbert.braun
+19:46:27.962 [TestNG-test-Test-2] INFO  api.test.UserTest - Starting GET user test for: herbert.braun
+19:46:27.962 [TestNG-test-Test-3] INFO  api.test.UserTest - Starting UPDATE user test for: herbert.braun
+19:46:30.943 [TestNG-test-Test-4] INFO  api.test.UserTest - DELETE user test passed for: herbert.braun
+19:46:31.008 [TestNG-test-Test-1] INFO  api.test.UserTest - POST user test passed for: herbert.braun
+19:46:31.008 [TestNG-test-Test-3] INFO  api.test.UserTest - UPDATE user test passed for: herbert.braun
+19:46:32.378 [TestNG-test-Test-3] INFO  api.test.UserTest - Verified updated user details for: herbert.braun
+19:46:52.224 [TestNG-test-Test-2] INFO  api.test.UserTest - Test data setup complete for user: moises.gislason
+19:46:52.247 [TestNG-test-Test-3] INFO  api.test.UserTest - Starting UPDATE user test for: moises.gislason
+19:46:52.248 [TestNG-test-Test-1] INFO  api.test.UserTest - Starting POST user test for: moises.gislason
+19:46:52.249 [TestNG-test-Test-2] INFO  api.test.UserTest - Starting GET user test for: moises.gislason
+19:46:52.250 [TestNG-test-Test-4] INFO  api.test.UserTest - Starting DELETE user test for: moises.gislason
+19:46:55.299 [TestNG-test-Test-4] INFO  api.test.UserTest - DELETE user test passed for: moises.gislason
+19:46:55.395 [TestNG-test-Test-2] INFO  api.test.UserTest - GET user test passed for: moises.gislason
+19:46:55.395 [TestNG-test-Test-3] INFO  api.test.UserTest - UPDATE user test passed for: moises.gislason
+19:46:55.395 [TestNG-test-Test-1] INFO  api.test.UserTest - POST user test passed for: moises.gislason
+19:47:21.206 [TestNG-test-Test-1] INFO  api.test.UserTest - Test data setup complete for user: golden.waters
+19:47:21.230 [TestNG-test-Test-1] INFO  api.test.UserTest - Starting POST user test for: golden.waters
+19:47:21.231 [TestNG-test-Test-2] INFO  api.test.UserTest - Starting GET user test for: golden.waters
+19:47:21.232 [TestNG-test-Test-4] INFO  api.test.UserTest - Starting DELETE user test for: golden.waters
+19:47:21.233 [TestNG-test-Test-3] INFO  api.test.UserTest - Starting UPDATE user test for: golden.waters
+19:47:24.552 [TestNG-test-Test-3] INFO  api.test.UserTest - UPDATE user test passed for: golden.waters
+19:47:24.554 [TestNG-test-Test-1] INFO  api.test.UserTest - POST user test passed for: golden.waters
+19:47:26.253 [TestNG-test-Test-3] INFO  api.test.UserTest - Verified updated user details for: golden.waters
+19:48:02.205 [TestNG-test-Test-3] INFO  api.test.UserTest - Test data setup complete for user: joann.borer
+19:48:02.235 [TestNG-test-Test-2] INFO  api.test.UserTest - Starting GET user test for: joann.borer
+19:48:02.237 [TestNG-test-Test-1] INFO  api.test.UserTest - Starting POST user test for: joann.borer
+19:48:02.239 [TestNG-test-Test-4] INFO  api.test.UserTest - Starting DELETE user test for: joann.borer
+19:48:02.240 [TestNG-test-Test-3] INFO  api.test.UserTest - Starting UPDATE user test for: joann.borer
+19:48:05.456 [TestNG-test-Test-4] INFO  api.test.UserTest - DELETE user test passed for: joann.borer
+19:48:05.507 [TestNG-test-Test-1] INFO  api.test.UserTest - POST user test passed for: joann.borer
+19:48:05.508 [TestNG-test-Test-3] INFO  api.test.UserTest - UPDATE user test passed for: joann.borer
+19:48:05.508 [TestNG-test-Test-2] INFO  api.test.UserTest - GET user test passed for: joann.borer
+19:48:07.101 [TestNG-test-Test-3] INFO  api.test.UserTest - Verified updated user details for: joann.borer
+20:39:18.157 [main] INFO  api.test.UserTest - Test data setup complete for user: florance.wisozk
+20:39:18.164 [main] INFO  api.test.UserTest - Starting POST user test for: florance.wisozk
+20:39:19.269 [main] INFO  api.test.UserTest - POST user test passed for: florance.wisozk
+20:39:19.271 [main] INFO  api.test.UserTest - Starting GET user test for: florance.wisozk
+20:39:20.393 [main] INFO  api.test.UserTest - GET user test passed for: florance.wisozk
+20:39:20.396 [main] INFO  api.test.UserTest - Starting UPDATE user test for: florance.wisozk
+20:39:21.505 [main] INFO  api.test.UserTest - UPDATE user test passed for: florance.wisozk
+20:39:23.073 [main] INFO  api.test.UserTest - Verified updated user details for: florance.wisozk
+20:39:23.075 [main] INFO  api.test.UserTest - Starting DELETE user test for: florance.wisozk
+20:39:24.183 [main] INFO  api.test.UserTest - DELETE user test passed for: florance.wisozk
+20:40:06.161 [main] INFO  api.test.UserTest - Test data setup complete for user: britt.wisoky
+20:40:06.167 [main] INFO  api.test.UserTest - Starting POST user test for: britt.wisoky
+20:40:07.269 [main] INFO  api.test.UserTest - POST user test passed for: britt.wisoky
+20:40:07.271 [main] INFO  api.test.UserTest - Starting GET user test for: britt.wisoky
+20:40:08.355 [main] INFO  api.test.UserTest - GET user test passed for: britt.wisoky
+20:40:08.358 [main] INFO  api.test.UserTest - Starting UPDATE user test for: britt.wisoky
+20:40:10.118 [main] INFO  api.test.UserTest - UPDATE user test passed for: britt.wisoky
+20:40:11.296 [main] INFO  api.test.UserTest - Verified updated user details for: britt.wisoky
+20:40:11.298 [main] INFO  api.test.UserTest - Starting DELETE user test for: britt.wisoky
+20:40:12.821 [main] INFO  api.test.UserTest - DELETE user test passed for: britt.wisoky
+21:15:08.348 [main] INFO  api.test.UserTest - Test data setup complete for user: luther.mante
+21:15:08.357 [main] INFO  api.test.UserTest - Starting POST user test for: luther.mante
+21:15:09.797 [main] INFO  api.test.UserTest - POST user test passed for: luther.mante
+21:15:09.797 [main] INFO  api.test.UserTest - Starting GET user test for: luther.mante
+21:15:11.137 [main] INFO  api.test.UserTest - GET user test passed for: luther.mante
+21:15:11.137 [main] INFO  api.test.UserTest - Starting UPDATE user test for: luther.mante
+21:15:12.780 [main] INFO  api.test.UserTest - UPDATE user test passed for: luther.mante
+21:15:14.051 [main] INFO  api.test.UserTest - Verified updated user details for: luther.mante
+21:15:14.051 [main] INFO  api.test.UserTest - Starting DELETE user test for: luther.mante
+21:15:15.421 [main] INFO  api.test.UserTest - DELETE user test passed for: luther.mante
